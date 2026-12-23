@@ -6,12 +6,13 @@ Before this I researched for India's Ministry of Finance and built anti-fraud mo
 
 ## What I'm building
 
-**Vesper** is the assistant I run my own work on. I message or call her, and she uses my calendar, email and notes. A free starter is on the way, and a hosted version has a [waitlist](https://meteorify.si/#waitlist).
+**Vesper** is the assistant I run my own work on. I message or call her, and she uses my calendar, email and notes. You can run the free [starter](https://github.com/govindgoel2001/vesper-starter) today, and a hosted version has a [waitlist](https://meteorify.si/#waitlist).
 
 ## Code you can run
 
 | Project | What it does |
 |---|---|
+| [vesper-starter](https://github.com/govindgoel2001/vesper-starter) | A small home for the AI you already pay for. Reads your notes and uses your ChatGPT or Claude login |
 | [company-brain](https://github.com/govindgoel2001/company-brain) | One place to open Claude Code from, with a decision log per department |
 | [portfolio-manager](https://github.com/govindgoel2001/portfolio-manager) | Reads public filings, has four AI models argue each stock, and measures it against the S&P 500 on a paper account |
 | [polyedge](https://github.com/govindgoel2001/polyedge-claude-sports-arbitrage) | Tests whether YES/NO arbitrage on Polymarket survives fees and latency. Research and paper trading only |
